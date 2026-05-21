@@ -1,0 +1,42 @@
+5/4
+** LEARNING LIST**
+1. Riverpod, Rive & coqui local stuff
+2. coupling and cohesion
+3. law of demeter
+4. SOLID principles
+4. DIP - Dependency Inversion principles
+5. architecture
+6. Streams & reactive?
+7. Asynch/futures & isolates - concurrency
+8. inversion of control
+9. Design Patterns:
+    — Factory: create agents (e.g. QualifyAgent, ObjectionAgent) through a common interface.
+    — Strategy: swap out different scoring algorithms at runtime (e.g. a “blitz” vs. “deep-dive” simulation).
+    — Observer: UI widgets subscribe to changes in data models (e.g. user credits, new badge unlocked).
+    — Adapter: wrap third-party APIs (OpenAI, Coqui) behind your own simple, testable interfaces.
+10. Networking & data persistence
+    - websockets, rest gRPC
+    - local caching like sharedpred and sql
+11. Flutter DevTools
+12. Performance - rebuild profiler, timeline, cpumemory charts
+    - optimize listviews with cons widgets, repaintboundary, chunked builds (lazyload too)
+13. Secure store (not just shared pref, look at flutter_secure_storage)
+14. network security config and ap transport security to enforce https
+    - plus privacy and data regulations (gdpr, ccpa) for outside usa
+15. GRASP (General Responsibility Assignment Software Patterns)
+16. Domain-Driven Design (DDD) Basics
+17. Refactoring and Code Smells
+    - learn martin fowlers catalog of code smells(e.g. Long Method, Feature Envy, Shotgun Surgery) and the refactorings to clean them up (Extract Class, Introduce Parameter Object, Replace Conditional with Polymorphism).
+18. Anti-patterns to avoid - Recognize common traps like God Objects, Spaghetti Code, Cargo Cult Programming, or Golden Hammer (using the same solution everywhere).
+19. Meta-programming & generics 
+    - for dart: mixins, extension methods, generics to write more flexible, reusable abstractions.
+20. More design patterns to learn (creational, structual, behavioral)
+21. Testing & QA
+22. CI/CD & release automation (github, codemagic)
+23. Monitoring and analytics
+    - Usage, performance monitoring, custom dashboard to monitor kpis in real time
+24. Offline and sync logic (connectivity_plus)
+25. in ap and monetizations (more of a to do with revcat) and in_app_purchase
+5/3
+Learn isolates for business logic
+of course learn riverpod

@@ -1,0 +1,161 @@
+
+
+current 4-17 update:
+
+1.do onboarding/signin stuff in terms of logo and fonts/ animation on title & subtitle
+fix textfields onboarding and the final thing - DONE
+1A - Just finish initial page, and make a skip button & progress bar
+2. tab bars are easier than it seems. finish focus agents and framework agents - do the icons & background
+3. statistics - customize all the cards
+    make a moving forward sectionDONE , move the view details DONE & figure out the progress indicators
+4. stat details - expand the whire card DONE, get the overview looking nice. color and change size of progress bars then change fonts & row fonts
+5. finalize all the fonts, shadows & depths, background images, visual hiearchy
+6. do settings page
+
+i can do this in like 3-4 days of grinding WRONG! more like a month lol
+
+4-27
+tiny tasks to do:
+1. intro screen buttons and logo - buy a new logo
+1A. redo the intro screen flow, see how it's done on professional apps.
+2. add in-app review settings page
+3. finish all the setting pages
+4. polish statistic details like completely. but i'd do gamification first to see how to integrate it into details 
+5. do responsiveness before business logic
+6. make all agent pictures the same theme
+7. animiations
+8. account deletion is needed for guidelines
+
+
+big tasks:
+1. quadruple check Apple guidelines and match it to app
+
+
+
+do locked/unlocked options (part of gamification though)
+*******************************************************
+
+
+4/27 gamification plan:
+ replace the circle graphs in stats with gamification info
+ put credit stuff where the illustration is in agents, move illustration to moving forward
+
+ once gamification is done you just need to do final polishing and business logic.
+
+4/27:
+just do the bottom modal buttons on the intro
+sign in is fine
+do onboarding intro page.
+for onboarding i dont think it was good.
+so im going to do an interactive tts onBoarding once i set up my business logic.
+for now, just wrap up the intro screen, get my icon redone & fix the buttons. and see if signin/createacc is up to par
+
+4/25 to do:
+intro and onboarding screen day, then continue adjusting statistics and a bit of settings
+*put labels on top of text bars
+
+
+
+
+
+4-24/25 to do:
+Statistic page polish:
+1. 1st do the statistic overview and moving forward cards. create lists of different variables that can be put in each.DONE
+2. then do the subcat overview cards.DONE
+3. then polish the page overall - white part with the line graph modernize it. decide on the background for the top. figure
+out anything else
+
+GAMIFICATION: I need to do it to finish it
+
+Setting Page Polish:
+
+fix headlines and spacing. create pages for each setting tab, keep it simple tbh (DONE)
+
+intro and onboarding revisit:
+fix button just decide on one button primary. then also change logic to do validation on submit
+onboarding looks lame, the quiz is boring. look for something to spice it up
+fix textfields to cupertino style
+DO SKIP AND PROGRESS FOR ONBOARDING
+
+
+
+
+
+
+
+
+
+
+
+
+
+4-23 morning: statistics plan for Saturday
+Next step now: Statistics. 
+First: Polish top part: title and the circle charts. assign a value to them & figure 
+            out how youre going to design the charts
+Next: *make an overview card widget that you can put in each category. DONE
+then make a moving forward card too.
+Then make the report tab, not sure how though will have to think it out.
+Then just polish it - make the chart, title look nice. fix the background of detail
+
+After i finish stats i just have to do settting and a few polishes to my intro screen. 
+make intro circle animation bigger, polish the buttons. then finish your onboarding. <- 3 night to do this
+
+then go into final phase os UI: dropover and calls. while you do that buy a new icon too! <2-3 nights to do this.
+so i should be done in 2 weeks with UI.
+
+Then learn riverpod rive and coquie.
+
+
+
+4-23 notes.
+Next step: make custom variables for all card widgets.DONE 
+then: make all cards in your UI. DONE
+
+
+4/19 update: 2 days of grinding and im like 20% done. so 10 days total it will take me it looks like. i predict UI is done by 
+april 29/30ish
+
+
+
+4/19 notes: Stats & Agents:
+
+do all the agent card designs when you return on tuesday
+card backgrounds and structures.
+make a full cycle agent card.
+statistics - do moving forward card. decide on how to do the circls - just 1 or 2 then a radial on view details? / etc.
+View details is mostly done, just polish and do the business logic
+
+
+
+
+
+4/17&18: for onboarding:
+
+do the 'what do you feel page' then do another page for skills user would like to improve where multiselect chips is okay.
+then:
+on final page, it fake loads and goes you're all set! with an animation.
+user taps to begin and an animation pops up and some celebratory thing appears when user goes to home page. COMPLETE
+then, a popup appears telling user what to do. to guide them to start. - INPROGRESS NEED TO DO PROVIDERS/BUSSNESS LOGIC FIRST
+
+im jsut thinking like maaybe depending on what they select for forward: it's the title: Your SlickSale profile & program has been created
+
+Your generated program will guide you to be:
+Jonny Doe the fearless salesperson
+Influential to their prospects
+Objection handling master
+
+estimated income increase: +$360,000 / year <- i didnt like it on completion page. maybe on intro popup.
+
+
+
+
+
+NEXT PHASE:
+do sim modal sheets & recent sim popover
+do callui screens
+THEN:
+next step is to 1. learn riverpod for real before i do the business logic
+1B. just review some animations and google what the logic is and how to properly implement them.
+2. learn how to use rive & coqui for live tts lipsync
+THEN: itll be easy to reverse engineer what to do.

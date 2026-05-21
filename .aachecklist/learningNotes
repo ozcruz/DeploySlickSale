@@ -1,0 +1,16 @@
+	•	Coupling measures how much one module or class depends on another.
+	•	High coupling → lots of interdependencies → harder to change one without breaking others.
+	•	Low (loose) coupling → modules interact through well-defined interfaces, minimizing “ripple effects.”
+	•	Cohesion measures how focused the responsibilities of a single class/module are.
+    
+	•	High cohesion → a class does one thing well; its code “belongs” together.
+	•	Combined, you want low coupling + high cohesion so each part of your system can evolve independently.
+
+2. The Law of Demeter
+
+Often phrased as “don’t talk to strangers,” it says that an object should only call methods on:
+	1.	Itself
+	2.	Its own fields
+	3.	Objects passed in as parameters
+	4.	Objects it creates
+	5.	Its direct components

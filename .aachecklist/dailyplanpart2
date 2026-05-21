@@ -1,0 +1,163 @@
+Part 2 plan:
+1. finish all UI - gamification, new logo, all other changes.
+2. Set up plan for business logic.
+ - learn riverpod and animations
+ - set up Rive and coqui.tts
+ - lay it out fully how you're going to integrate AI and back end with gamification
+Then take a ~ 2 week break. make money enjoy yourself get a massage etc.
+
+part 2 plan update (5/4)
+1. almost done just need to polish the UI and get the logo done
+2. another phase needs to be added in - learning. i set up my learning plan to do after i finish my UI.
+3. ill spend like 2-3 weeks learning then the same on business logic and be done.
+4. so 1 more week on UI (like 3 more all nighters), 6 allnights on learning then lets say 10 on logic
+    - 21 allnighters = 6 weeks about lets be honest.
+    - probably 8 if you include everything i need to do apis, server localization, database, security
+
+
+
+
+
+
+from gpt: 	•	To push cohesion further, consider moving all text‐style tweaks into a custom AppTextStyles class or extension so your pages just say style: AppTextStyles.header rather than repeating similar TextStyle constructors.
+
+
+
+5-3 all pages initial design complete.
+currently im looking at what UI changes i need to make.
+brain feels funky so im gonna fr take a break realll soon like after next weekend.
+
+checklist:
+- look into centralizing themes
+- fix single rounded corner pattern
+- statsSubPages fixes:
+    - navigate back to statistics when i click statistics tab from a subpage
+    - appropriate back button color on subpages
+    - blend green success with rest of page
+    - structure out stat detail tabs - what will each tab say?
+    - fix text theme of details
+    - fix details gradient
+    - fix details top navbar bug: when i scroll up on panel the top navbar turns white
+    - make the category row more visible - with a chip according to gpt
+    - challenges make the panel slightly lower and put welcome text in top left grid
+- stats fixes: 
+    - align profile section
+    - dive deeper to what the chips should say
+    - change next challenge text to a header. add personality to it
+    - report overviewvard should have a feedback report status on the top right - when was the last report and is a new one ready?
+    - remove moving forward section
+    - fix spacing
+- agent fixes:
+    - unround single rounded corners
+    - make full sales cards bigger
+    - focus and advanced agents should only be available when unlocked 
+        - decide how to show let user know about them before unlock to motivate them
+    - movingforward card should be replaced with the credits left card we made in figma
+    - add personality - maybe a statement to user at top of tab? or emojis?
+- dashboard fixes
+    - make recent simulations list
+        - what will go in each card?
+        - user can delete history in settings
+    - fix spacing
+    - add personality to it & make it personal to user. look at other apps for this tbh
+
+- intro fixes
+    - new logo needed
+    - make dot bigger
+    - change copy
+    - look into maybe adding an overlayed background picture?
+    - bottom sheet blent it and give it two options - continue with apple or email.
+    - polish the buttons completely
+    - figure out what the signin/createacc flow should be
+- Signin fixes
+    - change it to apple only
+- createacc fixes
+    - changes it to apple as well
+    - figure out what userinput is needed, how to do verification. (during business logic phase)
+- onBoarding fixes
+    - after i finish business logic i will do this last because im just gonna do an app demo
+    - just incentivize users to answer 2-3 quick questions then go to dashboard and add in some personalization based off the answers.
+
+
+
+
+
+
+
+
+
+
+
+
+5-2 plan
+- look at figma mockup real qucik make last minte changes.
+- start coding it
+
+5-2 
+progress.
+Gamification is hard but i got it down. key was to seperate level (xp) and score.
+code it then from there see how to polish.
+- so first ill code all the gamification stuff. Im thinking of changing up the next challenge or 
+    credits left card bc they look too similar and i dont like it
+- look into switching today's simulation with overview in dashboard
+- finish intro screen
+- make a statistic detail gradient
+- finish the detail page
+
+4-30
+planner
+lift then do ~3 hours of uber eats try to make $50. complete
+slicksale to do:
+1. figure out the gamification stuff.
+2. look into buying a new logo on fiverr
+3. polish stat details
+4. put credit section in agents, put illustration in moving forward stat section
+
+
+Gamification
+ what formula will it be?
+what will it look like?
+what trophys and badges, what will they look like and how will they be communicated in app?
+
+
+4-27
+tiny tasks to do:
+1. intro screen buttons and logo - buy a new logo
+1A. redo the intro screen flow, see how it's done on professional apps.
+2. add in-app review settings page
+3. finish all the setting pages
+4. polish statistic details like completely. but i'd do gamification first to see how to integrate it into details 
+5. do responsiveness before business logic
+6. make all agent pictures the same theme
+7. animiations
+8. simmering
+9. new user instances for all widgets
+10. account deletion is needed for guidelines
+11. recent sims list
+
+normal sized tasks:
+1. gamification
+2. onboarding finish (likely after business logic is done.)
+3. do call/meeting UI
+4. do bottom modal sheet
+
+for business logic as of now:
+1. do firebase and login save
+2. notifications
+3. set up openai chat
+4. first code sales meeting
+5. once salesmeeting is coded, research rive and coquie
+6. code statistics and ratings / reviews
+7. code cold call, focus, and advanced frameworks
+8. figure out illustration / user personalization
+9. figure out onboarding chat feature
+
+*and comply with apply guidelines
+
+*****************************************************************
+
+4/27:
+productibity has been slow. i think its time for a break for real.
+rest today, jiu jitsu tmrw tuesday, yoga, do food deliver make money.
+come back saturday. take a week off you grinded hard as fuck to get to here.
+

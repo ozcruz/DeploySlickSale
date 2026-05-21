@@ -1,0 +1,113 @@
+TO DO BEFORE DEPLOYMENT:
+
+* test new simulation format, design and code if its legit. "full cycle simulation"
+
+4/9
+Goals this week:
+1. do introscreen and login COMPLETE
+2. do onboarding COMPLETE 
+3. start on dashboard COMPLETE
+** responses API may replace assistants
+
+4/10
+Goals
+finish the following this week and get to part 2
+1. finish rest of UI outline: Agents, Stats, Settings COMPLETE
+2. Then Finish Call UI outlines. COMPLETE
+3. Polish up all Pages from intro, signin, onboarding, tabpages, and CallUI
+ in Progress 4/11. goal is to finish by 4/19
+4. Do popovers - modal bottom sheet, recent sim, callUI feedback & scenario
+4a. *test new FULL CYCLE SIMULATION format
+
+random things to look at:
+floating labels on input forms and hint text
+do modern apps simmer?
+
+Polishing Plan
+1. Polish intro, logins and onboarding first.
+to do: just copy paste it all from figma and if you want to do things different wait till everything is copy pasted.
+so: learn the spacing and color schemes of each page. 
+- figure out your font scheme and how to put it in flutter
+- do the same for colors, maybe you can put them in your own variables globally
+- so what im gonna do first is focus on the font first, then the color theme. ill change up any needed elements and fix the spacing,
+- then add in illustrations & make onboarding feel personal and encourage investment.
+- figure out what variables are needed for sign up
+
+2. do tab bars
+- insert pictures and placeholders, redo all the cards. then colors and fonts. finish with spacing
+do dashboard and agents first. then statistics. then settings
+- figure out settings how it will be. what options.
+
+3. do call UI
+- easy but will only be complete with the logic. colors, spacing, fonts, chat, feedback placement
+
+4. do the copywriting (will do it again too for popovers & when business logic is done for marketing)
+- just find a vibe that matches the colors. probably more personal rather than professional. if personal,
+put a distance between the professional vibe and the copywriting's vibe so it's not incongruent.
+    - like acknowledge how professional it can be and help user be more professional in a friendly manner
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Part 2:
+5. Start business logic:
+6. Signup/in logic w firebase
+7. Full Simulation logic
+8. call feedback logic
+9. Statistics logic
+10. Different Agent's logic
+
+Part 3:
+11. Start responsive/adapative logic
+11a. do notifications
+
+Part 4:
+12. do in app user ratings
+13. do paywalls 
+14. analytic software
+
+
+
+
+*IDEA BRAINSTORM:
+- do a full sales cycle simulation instead & also add in scenario choice
+
+New simulation flow:
+User fills in bottom modal -> AI generates a scenario page for user to select
+ - What will scenario page be? IDK yet
+ - User will go through the full sales cycle:
+ if b2c: user will go in and talk to prospect, and prospect will say come back when wife is home / etc 
+            -> then ends call and loads up call with prospect or wife for user to close
+if b2b: user has to call around and talk to different people to get a hold of stakeholders
+             -> each stakeholder has a different personality/etc and must be persuaded properly 
+             -> then stakeholder will set a meeting with a higher powered person maybe w them included
+             -> repeat till closed.
+- during it the AI can give user help and even show a real time progress bar of how user is performing
+
+this is way better than custom simulation and worth millions$$
+
+    - how to make this idea a reality:
+    test it in openAI playground.
+    design & code it then test it.
+
+    Meanwhile: I can code the focus agents so that i can get started? nah i dont feel it.
+    lets try this out first, it would be huge if it works
+
+
+
+
